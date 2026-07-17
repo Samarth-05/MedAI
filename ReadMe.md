@@ -405,9 +405,9 @@ No license file was included in the uploaded project. Consider adding an [MIT Li
 
 ---
 
-## Authors
+## Author
 
-Not available in the uploaded project (no project report was included among the uploaded files to pull author names from).
+Samarth Agrawal
 
 ---
 
