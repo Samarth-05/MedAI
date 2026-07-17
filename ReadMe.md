@@ -293,18 +293,6 @@ Metrics below come directly from the notebook's Ultralytics validation run (`mod
 
 ---
 
-## Screenshots
-
-> Screenshots weren't included in the uploaded project. Suggested placeholders for your repository:
-
-```
-images/homepage.png     # Landing view of the Detection tab
-images/result.png       # Annotated detection result with bounding boxes
-images/statistics.png   # Statistics tab with confidence/area tables
-```
-
----
-
 ## Key Components
 
 <details>
@@ -385,26 +373,6 @@ A pinned `requirements.txt` file wasn't available in the uploaded project.
 
 ---
 
-## Contributing
-
-Contributions are welcome.
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m 'Add your feature'`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Open a pull request
-
-Please open an issue first to discuss significant changes.
-
----
-
-## License
-
-No license file was included in the uploaded project. Consider adding an [MIT License](https://choosealicense.com/licenses/mit/) or a license appropriate for your intended use before publishing.
-
----
-
 ## Author
 
 Samarth Agrawal
@@ -424,6 +392,5 @@ Samarth Agrawal
 <div align="center">
 
 **MedAI — Endoscopy Polyp Detection System**
-*Developed for academic/research purposes*
 
 </div>
